@@ -1,0 +1,37 @@
+<resources>
+    <string name="app_name">Planejador de Viagens</string>
+
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Planejador de Viagens</string>
+    <string name="welcome_message">Calcule o custo estimado de sua próxima viagem!</string>
+    <string name="btn_start">Começar</string>
+
+    <!-- Step 1 - Distance -->
+    <string name="step1_title">Distância</string>
+    <string name="step1_label">Insira a distância a ser percorrida (em km)</string>
+    <string name="step1_placeholder">Ex: 500</string>
+
+    <!-- Step 2 - Consumption -->
+    <string name="step2_title">Consumo do Veículo</string>
+    <string name="step2_label">Insira o consumo médio do veículo (em km/L)</string>
+    <string name="step2_placeholder">Ex: 12.5</string>
+
+    <!-- Step 3 - Fuel Price -->
+    <string name="step3_title">Preço do Combustível</string>
+    <string name="step3_label">Insira o preço médio do combustível (por litro)</string>
+    <string name="step3_placeholder">Ex: 6.50</string>
+
+    <!-- Result Screen -->
+    <string name="result_title">Resultado da Viagem</string>
+    <string name="result_distance">Distância: %s km</string>
+    <string name="result_consumption">Consumo: %s km/L</string>
+    <string name="result_fuel_price">Preço do Combustível: R$ %s</string>
+    <string name="result_total_cost">Custo Total Estimado: R$ %s</string>
+    <string name="btn_plan_another">Planejar Outra Viagem</string>
+
+    <!-- Common -->
+    <string name="btn_next">Próximo</string>
+    <string name="btn_back">Voltar</string>
+    <string name="error_invalid_input">Por favor, insira um valor válido</string>
+    <string name="error_empty_field">Este campo não pode estar vazio</string>
+</resources>
